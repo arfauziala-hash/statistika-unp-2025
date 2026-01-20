@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background:
+        linear-gradient(rgba(0,80,40,0.7), rgba(0,80,40,0.7)),
+        url("https://unp.ac.id/sites/default/files/2022-06/kampus-unp.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+header img {
+    width: 100px;
+}
+
+header h1 {
+    margin: 10px 0 5px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+/* FORM */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #2e7d32;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* MENU */
+.menu-btn {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -320px;
+    width: 300px;
+    height: 100%;
+    background: white;
+    padding: 25px;
+    box-shadow: -5px 0 20px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.side-menu.show {
+    right: 0;
+}
+
+/* MENU ITEM */
+.menu-item {
+    width: 100%;
+    padding: 10px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.menu-item:hover {
+    background: #1b5e20;
+}
+
+.submenu {
+    display: none;
+    margin-top: 10px;
+    padding: 10px;
+    background: #f1f8f4;
+    border-radius: 8px;
+    font-size: 14px;
+}
+.submenu.show {
+    display: block;
+}
+/* FLOATING MATHEMATICS */
+.math-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.math-bg span {
+    position: absolute;
+    color: rgba(255,255,255,0.15);
+    font-weight: 700;
+    animation: float 20s infinite alternate ease-in-out;
+}
+
+/* POSISI ACAK */
+.math-bg span:nth-child(1) { top: 10%; left: 15%; font-size: 60px; }
+.math-bg span:nth-child(2) { top: 40%; left: 70%; font-size: 50px; }
+.math-bg span:nth-child(3) { top: 75%; left: 30%; font-size: 80px; }
+.math-bg span:nth-child(4) { top: 20%; left: 80%; font-size: 45px; }
+.math-bg span:nth-child(5) { top: 65%; left: 10%; font-size: 55px; }
+.math-bg span:nth-child(6) { top: 50%; left: 45%; font-size: 40px; }
+.math-bg span:nth-child(7) { top: 85%; left: 75%; font-size: 70px; }
+.math-bg span:nth-child(8) { top: 30%; left: 35%; font-size: 50px; }
+.math-bg span:nth-child(9) { top: 15%; left: 55%; font-size: 45px; }
+
+/* GERAK HALUS */
+@keyframes float {
+    from {
+        transform: translateY(0px) rotate(0deg);
+    }
+    to {
+        transform: translateY(-30px) rotate(10deg);
+    }
+}
+.menu-link {
+    display: block;
+    margin-top: 15px;
+    padding: 10px;
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.menu-link:hover {
+    background: #1b5e20;
+}

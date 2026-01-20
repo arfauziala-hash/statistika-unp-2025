@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Statistika UNP 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><!-- MATEMATIK FLOATING ELEMENTS -->
+<div class="math-bg">
+    <span>σ</span>
+    <span>x̄</span>
+    <span>∑</span>
+    <span>μ</span>
+    <span>π</span>
+    <span>f(x)</span>
+    <span>∫</span>
+    <span>√</span>
+    <span>📈</span>
+</div>
+
+<!-- MENU BUTTON -->
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<!-- SIDE MENU -->
+<div class="side-menu" id="sideMenu">
+    <h3>Menu</h3>
+
+    <a href="visi-misi.html" class="menu-link">
+        Visi & Misi
+    </a>
+
+    <a href="sejarah.html" class="menu-link">
+        Sejarah Statistika
+    </a>
+</div>
+
+<!-- HEADER -->
+<header>
+    <img src="logo-unp.png.jpeg" alt="Logo UNP">
+    <h1>Mahasiswa Statistika UNP 2025</h1>
+    <p>Universitas Negeri Padang</p>
+</header>
+
+<!-- KONTEN -->
+<div class="container">
+
+    <!-- DATA DIRI -->
+    <section class="card">
+        <h2>Input Data Mahasiswa</h2>
+        <form id="formMahasiswa">
+            <input type="text" id="nama" placeholder="Nama Lengkap" required>
+            <input type="text" id="nim" placeholder="NIM" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <button type="submit">Simpan</button>
+        </form>
+    </section>
+
+    <!-- TUGAS -->
+    <section class="card">
+        <h2>Pengumpulan Tugas</h2>
+        <form id="formTugas">
+            <input type="text" id="namaTugas" placeholder="Nama Tugas" required>
+            <input type="file" id="fileTugas" required>
+            <button type="submit">Upload</button>
+        </form>
+    </section>
+
+    <!-- TABEL -->
+    <section class="card">
+        <h2>Data Mahasiswa & Tugas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>NIM</th>
+                    <th>Email</th>
+                    <th>Tugas</th>
+                    <th>File</th>
+                </tr>
+            </thead>
+            <tbody id="tabelData"></tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
